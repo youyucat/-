@@ -1,0 +1,20 @@
+{
+  "name": "embedded-ai-toolchain",
+  "version": "0.1.0",
+  "description": "Codex plugin wrapper for the embedded AI toolchain",
+  "skills": [
+    "skills/embedded-bootstrap-planning",
+    "skills/embedded-change-contract",
+    "skills/embedded-coding-standards",
+    "skills/embedded-diagnosis",
+    "skills/embedded-hardware-acceptance",
+    "skills/embedded-acceptance-binding",
+    "skills/embedded-intake",
+    "skills/embedded-loop",
+    "skills/embedded-oracle",
+    "skills/embedded-requirement-intake",
+    "skills/embedded-repair",
+    "skills/embedded-review-gate",
+    "skills/embedded-variant-execution"
+  ]
+}

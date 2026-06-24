@@ -1,0 +1,4 @@
+from embedded_ai_toolchain.contracts.policy_decision import LayeredPolicyDecision
+
+
+EffectiveRuleDecision = LayeredPolicyDecision
